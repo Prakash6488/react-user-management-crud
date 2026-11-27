@@ -42,20 +42,22 @@ cd react-user-management-crud
 npm install
 ```
 
-4. Start the development server:
+4. Start JSON Server in the first terminal:
+
+```bash
+npx json-server db.json
+```
+
+5. Open a second terminal in the same project folder and start React:
 
 ```bash
 npm run dev
 ```
+
+6. Open the frontend URL shown in the terminal.
 
 ## Build
 
 ```bash
 npm run build
 ```
-
-## Author
-
-Prakash Kumar
-
-GitHub: https://github.com/Prakash6488

@@ -1,0 +1,422 @@
+
+/* ==================================================
+   COMMON CSS - ALL PAGES
+================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #10172f, #25205a, #38216b);
+    color: white;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+}
+
+button,
+input {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* ==================================================
+   HOME.JSX - HOME PAGE
+================================================== */
+
+.home-page {
+    width: 92%;
+    max-width: 1250px;
+    margin: 60px auto;
+}
+
+.home-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.home-header h1 {
+    font-size: 36px;
+    color: white;
+    margin-bottom: 12px;
+}
+
+.home-header p {
+    color: #c4c9e8;
+    font-size: 15px;
+}
+
+.add-btn {
+    background: linear-gradient(135deg, #00c6ff, #7b2ff7);
+    color: white;
+    padding: 15px 23px;
+    border-radius: 9px;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 0 5px 20px rgba(0, 198, 255, 0.25);
+}
+
+.add-btn:hover {
+    background: linear-gradient(135deg, #7b2ff7, #00c6ff);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(123, 47, 247, 0.5);
+}
+
+.table-card {
+    background: linear-gradient(135deg, #202b52, #292354);
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid #454b85;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
+}
+
+.table-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.table-heading h2 {
+    font-size: 23px;
+    color: white;
+}
+
+.table-heading span {
+    background: #483b91;
+    color: #d8d0ff;
+    padding: 9px 17px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.user-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+.user-table th {
+    background: linear-gradient(135deg, #6545d5, #3f51b5);
+    color: white;
+    padding: 17px 13px;
+    text-align: left;
+    font-size: 14px;
+}
+
+.user-table th:first-child {
+    border-radius: 8px 0 0 8px;
+}
+
+.user-table th:last-child {
+    border-radius: 0 8px 8px 0;
+}
+
+.user-table td {
+    padding: 17px 13px;
+    border-bottom: 1px solid #454b75;
+    color: #e0e5ff;
+    font-size: 13px;
+}
+
+.user-table tbody tr {
+    transition: 0.3s;
+}
+
+.user-table tbody tr:hover {
+    background: #343568;
+}
+
+.user-name {
+    color: #75d8ff !important;
+    font-weight: bold;
+}
+
+.action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.edit-btn,
+.read-btn,
+.delete-btn {
+    padding: 9px 13px;
+    border: none;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.edit-btn {
+    background: #2563eb;
+    color: white;
+}
+
+.edit-btn:hover {
+    background: #60a5fa;
+    transform: translateY(-2px);
+}
+
+.read-btn {
+    background: #059669;
+    color: white;
+}
+
+.read-btn:hover {
+    background: #34d399;
+    color: #102c28;
+    transform: translateY(-2px);
+}
+
+.delete-btn {
+    background: #dc2626;
+    color: white;
+}
+
+.delete-btn:hover {
+    background: #fb7185;
+    color: #400a18;
+    transform: translateY(-2px);
+}
+
+.no-users {
+    text-align: center;
+    padding: 35px;
+    color: #c4c9e8;
+}
+
+.loading {
+    text-align: center;
+    margin-top: 100px;
+    color: #8be9ff;
+    font-size: 28px;
+}
+
+
+/* ==================================================
+   CREATE.JSX AND UPDATE.JSX - FORM PAGE
+================================================== */
+
+.form-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 15px;
+    background: linear-gradient(135deg, #10172f, #30205f, #552b83);
+}
+
+.form-card {
+    width: 100%;
+    max-width: 490px;
+    background: linear-gradient(145deg, #252c55, #30275e);
+    padding: 38px;
+    border-radius: 18px;
+    border: 1px solid #6555a5;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.4);
+}
+
+.form-header {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.form-header h1 {
+    color: #ffffff;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.form-header p {
+    color: #c4c9e8;
+    font-size: 14px;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    color: #d9d5ff;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 14px;
+    background: #171d3c;
+    border: 1px solid #514b91;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    color: white;
+    transition: 0.3s;
+}
+
+.form-group input::placeholder {
+    color: #9299bd;
+}
+
+.form-group input:focus {
+    border-color: #00c6ff;
+    box-shadow: 0 0 12px rgba(0, 198, 255, 0.3);
+    background: #20264d;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(135deg, #00c6ff, #7b2ff7);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 5px;
+}
+
+.submit-btn:hover {
+    background: linear-gradient(135deg, #7b2ff7, #00c6ff);
+    transform: translateY(-3px);
+    box-shadow: 0 7px 20px rgba(0, 198, 255, 0.3);
+}
+
+.back-btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin-top: 16px;
+    padding: 14px;
+    background: #3a356c;
+    border: 1px solid #6861a7;
+    border-radius: 8px;
+    color: #e0ddff;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: #5145a0;
+    color: white;
+    border-color: #9b8cff;
+}
+
+
+/* ==================================================
+   READ.JSX - USER DETAILS PAGE
+================================================== */
+
+.read-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 15px;
+    background: linear-gradient(135deg, #10172f, #30205f, #552b83);
+}
+
+.read-card {
+    width: 100%;
+    max-width: 570px;
+    background: linear-gradient(145deg, #252c55, #30275e);
+    border-radius: 18px;
+    padding: 38px;
+    border: 1px solid #6555a5;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.4);
+}
+
+.read-header {
+    text-align: center;
+    padding-bottom: 28px;
+    border-bottom: 1px solid #55528a;
+}
+
+.profile-icon {
+    width: 85px;
+    height: 85px;
+    background: linear-gradient(135deg, #00c6ff, #7b2ff7);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+    font-weight: bold;
+    margin: 0 auto 18px;
+    box-shadow: 0 5px 20px rgba(0, 198, 255, 0.3);
+}
+
+.read-header h1 {
+    color: white;
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.read-header p {
+    color: #b7bce2;
+    font-size: 14px;
+}
+
+.details-section {
+    padding-top: 27px;
+}
+
+.details-section h2 {
+    color: #8be9ff;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 17px 13px;
+    border-bottom: 1px solid #454b75;
+    transition: 0.3s;
+}
+
+.detail-row:hover {
+    background: #393663;
+    border-radius: 7px;
+}
+
+.detail-row span {
+    color: #b9c0e5;
+    font-size: 14px;
+}
+
+.detail-row strong {
+    color: #8be9ff;
+    font-size: 14px;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.read-back {
+    margin-top: 27px;
+}

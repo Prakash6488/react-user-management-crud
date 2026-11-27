@@ -1,16 +1,61 @@
-# React + Vite
+# React User Management CRUD
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A React-based User Management application that allows users to manage records using CRUD operations.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Add new users
+- View user records
+- Edit existing user details
+- Delete user records
+- API communication using Axios
+- Client-side navigation using React Router DOM
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript
+- HTML
+- CSS
+- React Router DOM
+- Axios
+- JSON Server
+- Vite
 
-## Expanding the Oxlint configuration
+## Installation and Setup
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+1. Clone the repository:
+
+```bash
+git clone https://github.com/Prakash6488/react-user-management-crud.git
+```
+
+2. Open the project folder:
+
+```bash
+cd react-user-management-crud
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+## Build
+
+```bash
+npm run build
+```
+
+## Author
+
+Prakash Kumar
+
+GitHub: https://github.com/Prakash6488
